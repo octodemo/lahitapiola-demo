@@ -15,7 +15,7 @@ permissions:
   actions: read
   issues: read
 checkout:
-  ref: ${{ github.event.workflow_run.head_sha }}
+  ref: ${{ github.event.repository.default_branch }}
   fetch-depth: 0
 tools:
   github:
